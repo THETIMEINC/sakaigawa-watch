@@ -12,19 +12,19 @@
 <line x1="547.0" y1="20" x2="547.0" y2="340" stroke="#888" stroke-dasharray="2,3" stroke-width="1"/>
 <text x="550.0" y="32" fill="#888">現在</text>
 <line x1="55.0" y1="340" x2="55.0" y2="344" stroke="#666"/>
-<text x="55.0" y="356" text-anchor="middle" fill="#333">12/19 17:26</text>
+<text x="55.0" y="356" text-anchor="middle" fill="#333">12/19 20:23</text>
 <line x1="157.5" y1="340" x2="157.5" y2="344" stroke="#666"/>
-<text x="157.5" y="356" text-anchor="middle" fill="#333">12/19 19:56</text>
+<text x="157.5" y="356" text-anchor="middle" fill="#333">12/19 22:53</text>
 <line x1="260.0" y1="340" x2="260.0" y2="344" stroke="#666"/>
-<text x="260.0" y="356" text-anchor="middle" fill="#333">12/19 22:26</text>
+<text x="260.0" y="356" text-anchor="middle" fill="#333">12/20 01:23</text>
 <line x1="362.5" y1="340" x2="362.5" y2="344" stroke="#666"/>
-<text x="362.5" y="356" text-anchor="middle" fill="#333">12/20 00:56</text>
+<text x="362.5" y="356" text-anchor="middle" fill="#333">12/20 03:53</text>
 <line x1="465.0" y1="340" x2="465.0" y2="344" stroke="#666"/>
-<text x="465.0" y="356" text-anchor="middle" fill="#333">12/20 03:26</text>
+<text x="465.0" y="356" text-anchor="middle" fill="#333">12/20 06:23</text>
 <line x1="567.5" y1="340" x2="567.5" y2="344" stroke="#666"/>
-<text x="567.5" y="356" text-anchor="middle" fill="#333">12/20 05:56</text>
+<text x="567.5" y="356" text-anchor="middle" fill="#333">12/20 08:53</text>
 <line x1="670.0" y1="340" x2="670.0" y2="344" stroke="#666"/>
-<text x="670.0" y="356" text-anchor="middle" fill="#333">12/20 08:26</text>
+<text x="670.0" y="356" text-anchor="middle" fill="#333">12/20 11:23</text>
 <line x1="51" y1="340.0" x2="55" y2="340.0" stroke="#666"/>
 <text x="47" y="343.0" text-anchor="end" fill="#333">0.0</text>
 <line x1="51" y1="276.0" x2="55" y2="276.0" stroke="#666"/>
@@ -37,9 +37,9 @@
 <text x="47" y="87.0" text-anchor="end" fill="#333">4.8</text>
 <line x1="51" y1="20.0" x2="55" y2="20.0" stroke="#666"/>
 <text x="47" y="23.0" text-anchor="end" fill="#333">6.1</text>
-<polyline points="385.1,226.3 391.9,223.6 398.8,226.3 405.6,222.0 412.4,225.8 419.3,223.6 426.1,225.2 432.9,225.8 439.8,223.1 446.6,224.7 453.4,227.3 460.3,229.5 467.1,227.3 473.9,231.6 480.8,224.2 487.6,228.9 494.4,235.3 501.3,225.8 508.1,237.4 514.9,229.5 521.8,228.9 528.6,232.1 535.4,232.1 542.3,239.0" fill="none" stroke="#1a1a1a" stroke-width="2"/>
-<circle cx="542.3" cy="239.0" r="3.5" fill="#1a1a1a"/>
-<text x="548.3" y="233.0" fill="#1a1a1a">1.91m</text>
+<polyline points="380.7,225.8 387.5,237.4 394.4,229.5 401.2,228.9 408.0,232.1 414.9,232.1 421.7,239.0 428.5,240.6 435.4,233.7 442.2,234.2 449.0,232.6 455.9,234.2 462.7,237.9 469.5,237.4 476.4,233.2 483.2,233.2 490.0,237.9 496.9,230.0 503.7,240.6 510.5,234.2 517.4,234.2 524.2,235.8 531.0,230.5 537.9,239.0" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="537.9" cy="239.0" r="3.5" fill="#1a1a1a"/>
+<text x="543.9" y="233.0" fill="#1a1a1a">1.91m</text>
 <rect x="63" y="28" width="280" height="82" fill="#ffffff" fill-opacity="0.9" stroke="#ccc"/>
 <text x="69" y="42" fill="#333" font-weight="bold">到達予想</text>
 <text x="69" y="57" fill="#888">水防団待機水位: 見込みなし</text>
